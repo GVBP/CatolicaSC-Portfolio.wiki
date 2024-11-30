@@ -20,6 +20,8 @@ O texto está organizado como descrito a seguir. A Seção 1 contém os detalhes
 
 ---
 
-Próxima leitura:
+## Leitura adicional:
 
-- [Seção 1 - Descrição do Projeto](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/DescricaoProjeto)
+- "[Seção 1 - Descrição do Projeto](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/DescricaoProjeto)"
+- "[Seção 2 - Especificação Técnica](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica)"
+- "[Seção 3 - Próximos Passos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/ProximosPassos)"
