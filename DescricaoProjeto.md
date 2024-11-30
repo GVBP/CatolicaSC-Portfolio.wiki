@@ -14,12 +14,9 @@ Os principais problemas a serem abordados são:
 
 É importante ressaltar as delimitações dos problemas que o projeto não abordará:
 
-- não substituirá a orientação de um profissional financeiro qualificado;
 - não exportará os dados para análise externa;
-- não emitirá relatórios para realização de imposto de rende ou afins;
 - não terá integração com contas bancárias;
 - não importará transações e saldos externos ao aplicativo;
 - não oferecerá suporte aos demais idiomas, além do português brasileiro;
-- não oferecerá suporte de filtros para receitas e despesas lançadas;
-- não oferecerá suporte de pesquisa para receitas e despesas lançadas;
+- não oferecerá suporte de pesquisa/filtros para receitas, despesas ou investimentos lançados;
 - não será disponibilizado como uma aplicação móvel para dispositivos iOS e Android.
