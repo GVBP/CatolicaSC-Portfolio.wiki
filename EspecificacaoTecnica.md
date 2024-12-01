@@ -13,33 +13,33 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 ### Requisitos Funcionais (RF):
 
-> **Autenticação e Gerenciamento com Clerk (RF1)**: O sistema deve permitir que o cliente realize login e logout com validação de credenciais, por meio do serviço de integração Clerk, garantindo autenticação segura e validação de sessão para proteger o acesso às funcionalidades.
+> **Autenticação e Gerenciamento com Clerk (RF1)**: O sistema deve permitir que o cliente realize login e logout de forma segura, utilizando o serviço de integração Clerk. Deve garantir a validação de credenciais, gerenciamento de sessão e proteção do acesso às funcionalidades do sistema.
 >
-> **Dashboard Financeira (RF2)**: O sistema deve exibir relatórios gráficos na dashboard, detalhando receitas, despesas e investimentos por período (anual/mensal).
+> **Dashboard Financeira (RF2)**: O sistema deve apresentar uma dashboard com relatórios gráficos interativos, detalhando receitas, despesas e investimentos dos usuários. Os relatórios devem ser gerados para períodos definidos, como anual e mensal, facilitando a análise financeira.
 >
-> **Insights Financeiros IA (RF3)**: A dashboard deve fornecer insights financeiros gerados pela integração com o sistema Gemini.
+> **Insights Financeiros com IA (RF3)**: A dashboard deve fornecer insights financeiros personalizados, gerados por meio da integração com o sistema Gemini. Esses insights devem ser baseados nos registros de transações e oferecer recomendações úteis para o cliente.
 >
-> **Gerenciamento de Transações (RF4)**: O sistema deve permitir que o cliente controlem as transações financeiras, classificadas como receitas, despesas ou investimentos.
+> **Controle de Transações (RF4)**: O sistema deve permitir que o cliente registre, edite e exclua transações financeiras. As transações devem ser classificadas como receitas, despesas ou investimentos e apresentar informações detalhadas, como data, categoria, descrição e valor.
 >
-> **Gerenciamento de Assinatura (RF5)**: O sistema deve permitir que o cliente visualize o status de sua assinatura e realize a compra ou cancelamento. O cliente deve ser redirecionado para a página de checkout do Stripe ao realizar pagamentos de assinaturas.
+> **Controle de Assinatura (RF5)**: O sistema deve possibilitar que o cliente visualize o status atual de sua assinatura, realize a compra, alterações ou o cancelamento. Durante o processo de pagamento, o cliente deve ser redirecionado para a página de checkout segura do Stripe.
 >
-> **Processamento do Pagamento (RF6)**: O sistema deve atualizar automaticamente o status da assinatura no Clerk após o processamento do pagamento, utilizando webhooks do Stripe.
+> **Processamento de Pagamento com Stripe (RF6)**: O sistema deve integrar-se ao Stripe utilizando webhooks para garantir a sincronização em tempo real dos pagamentos ou cancelamento das assinaturas. Após o processamento, deve atualizar automaticamente o status da assinatura no serviço Clerk.
 
 ### Requisitos Não-Funcionais (RNF):
 
-> **Segurança (RNF1)**: O sistema deve garantir um acesso seguro ao usuário por meio da autenticação.
+> **Segurança (RNF1)**: O sistema deve assegurar acesso seguro aos usuários, implementando autenticação robusta e protegendo dados sensíveis durante o processo de login e em todas as interações com a aplicação.
 >
-> **Usabilidade (RNF2)**: O sistema deve ter uma interface de usuário intuitiva e amigável, facilitando a navegação e o uso por parte dos usuários.
+> **Usabilidade (RNF2)**: O sistema deve proporcionar uma interface de usuário intuitiva e amigável, garantindo uma navegação simples e eficiente, minimizando a curva de aprendizado e facilitando o uso para todos os perfis de usuários.
 >
-> **Desempenho (RNF3)**: O sistema deve ser capaz de manter um desempenho imediato nas respostas das operações.
+> **Desempenho (RNF3)**: O sistema deve apresentar um desempenho otimizado, garantindo respostas rápidas para todas as operações realizadas pelos usuários, com tempo de resposta mínimo para as requisições mais comuns.
 >
-> **Manutenção (RNF4)**: O sistema deve ser fácil de manter e atualizar, com processos claros para implementar correções de bugs, adicionar recursos e garantir a compatibilidade com atualizações de sistemas operacionais e navegadores.
+> **Manutenção (RNF4)**: O sistema deve ser projetado para ser fácil de manter e atualizar, com processos bem definidos para corrigir bugs, implementar novos recursos e assegurar a compatibilidade com as atualizações de sistemas operacionais e navegadores.
 >
-> **Linguagens de Programação (RNF5)**: O sistema deve ser desenvolvido utilizando a tecnologia NextJS, incluindo a interface do usuário e a lógica de negócios no lado do cliente e servidor.
+> **Linguagens de Programação (RNF5)**: O sistema deve ser desenvolvido utilizando Next.js como framework principal, garantindo que tanto a interface do usuário quanto a lógica de negócios sejam implementadas de maneira eficiente tanto no lado do cliente quanto no lado do servidor.
 >
-> **Banco de Dados (RNF6)**: O sistema deve utilizar o PostgreSQL como banco de dados principal para armazenamento e gerenciamento de dados.
+> **Banco de Dados (RNF6)**: O sistema deve utilizar PostgreSQL como seu banco de dados principal para o armazenamento e gerenciamento de dados, garantindo a integridade e a performance adequadas para o volume de informações tratadas.
 >
-> **Integração com Serviços Externos (RNF7)**: O sistema deve integrar-se com o Clerk, Stripe e Gemini para garantir integridade entre as aplicações.
+> **Integração com Serviços Externos (RNF7)**: O sistema deve integrar-se perfeitamente com os serviços externos Clerk, Stripe e Gemini, assegurando a troca de dados e a manutenção da integridade das operações entre os sistemas.
 
 ## 2.1.2. Representação dos Requisitos
 
@@ -50,6 +50,13 @@ Nesta seção, é abordado a representação dos Requisitos Funcionais (RFs) por
 O diagrama de caso de uso está dividido em 2UC's.
 
 <!-- Continuar: Implementar os 2UC's -->
+
+O diagrama de caso de uso está dividido em 3UC's. Na figura 1, é ilustrado o caso de uso do acesso ao sistema. Com a disponibilidade do sistema, o usuário cadastra uma nova conta (UC001 - RF1) ou insere suas credenciais para acessar o sistema (UC001 - RF2). O sistema verifica as credenciais (UC003 - RF3) e redireciona o usuário para a página inicial.
+
+![Figura 1: Caso de Uso do Acesso ao Sistema](docs/uc_acesso_sistema.png)
+_Figura 1: Caso de Uso do Acesso ao Sistema_
+
+Na figura 2, é ilustrado o caso de uso dos lançamentos. O usuário insere o cadastro do tipo de despesa e receita (UC004 - RF4), para registrar suas despesas e receitas de forma categorizada (UC005 - RF5) e cada registro inserido no sistema, é alterado o saldo atual automaticamente (UC006 - RF6). O usuário navega pelos lançamentos financeiros de meses anteriores (UC007 - RF7) e pode obter uma visualização gráfica com detalhes do seu resultado mensal (UC008 - RF8), ambos os requisitos utilizam a funcionalidade que consulta a base de dados para obter todos ou parte dos lançamentos registrados no sistema (UC009 - RF9).
 
 </details>
 
