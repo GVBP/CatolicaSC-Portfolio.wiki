@@ -1,22 +1,22 @@
-## 2. Especificação Técnica
+# 2. Especificação Técnica
 
 Essa aplicação abordará uma arquitetura geral monolítica, utilizando como tecnologia o NextJS<sup>[17]</sup>, que é um um framework React com foco em produção e eficiência criado e mantido pelos engenheiros da Vercel<sup>[29]</sup>. A representação de design segue o modelo C4, com as três principais camadas, contexto, contêiner e componentes sendo representadas nesse documento, na seção [2.2.3. Modelos C4](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#223-modelos-c4).
 
 ---
 
-### 2.1. Requisitos de Software
+# 2.1. Requisitos de Software
 
 A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [2.1.2. Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
 
-#### 2.1.1. Lista de Requisitos
+## 2.1.1. Lista de Requisitos
 
-##### Requisitos Funcionais (RF):
+### Requisitos Funcionais (RF):
 
 <!-- Continuar: Implementar os RFs -->
 
 **(RF1)**: .
 
-##### Requisitos Não-Funcionais (RNF):
+### Requisitos Não-Funcionais (RNF):
 
 **Segurança (RNF1)**: O sistema deve garantir um acesso seguro ao usuário por meio da autenticação.
 
@@ -30,11 +30,11 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 **Banco de Dados (RNF6)**: O sistema deve utilizar o PostgreSQL como banco de dados principal para armazenamento e gerenciamento de dados.
 
-#### 2.1.2. Representação dos Requisitos
+## 2.1.2. Representação dos Requisitos
 
 Nesta seção, é abordado a representação dos Requisitos Funcionais (RFs) por meio de um Diagrama de Casos de Uso (UML) para o aplicativo SmartFin. Este diagrama fornecerá uma visão geral das principais funcionalidades que o sistema oferecerá aos usuários, permitindo uma compreensão clara das interações entre o usuário e o sistema.
 
-##### Diagrama de Caso de Uso:
+### Diagrama de Caso de Uso:
 
 O diagrama de caso de uso está dividido em 2UC's.
 
@@ -42,11 +42,11 @@ O diagrama de caso de uso está dividido em 2UC's.
 
 ---
 
-### 2.2. Considerações de Design
+# 2.2. Considerações de Design
 
 Nesta seção, é explorado as considerações de design que guiarão o desenvolvimento do aplicativo SmartFin, além disso, terá aspectos relacionados à usabilidade, experiência do usuário, arquitetura de software e design visual. O banco será disponibilizado via cloud por meio da plataforma NeonDB<sup>[16]</sup>.
 
-#### 2.2.1. Visão Inicial da Arquitetura
+## 2.2.1. Visão Inicial da Arquitetura
 
 ![Figura 4: Visão Arquitetura Simples](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/visao_arquitetura_simples.png)
 _Figura 4: Visão Arquitetura Simples_
@@ -57,7 +57,7 @@ _Figura 4: Visão Arquitetura Simples_
 - **camada de serviço**: tem por objetivo conectar a aplicação a serviços internos e externos, incluindo a comunicação com a terceira camada;
 - **camada de acesso aos dados**: representa o banco de dados, no qual as informações são armazenadas e recuperadas conforme necessário.
 
-#### 2.2.2. Padrões de Arquitetura
+## 2.2.2. Padrões de Arquitetura
 
 Nesta seção, é apresentado os padrões de arquitetura selecionados para orientar o desenvolvimento do aplicativo SmartFin.
 
@@ -65,11 +65,12 @@ Nesta seção, é apresentado os padrões de arquitetura selecionados para orien
 - Single Page Application (SPA);
 - Aplicação Monolítica.
 
-#### 2.2.3. Modelos C4
+## 2.2.3. Modelos C4
 
 Os modelos C4<sup>[2]</sup> (Context, Containers, Components, Code) oferecem uma estrutura robusta para detalhar a arquitetura de um sistema em diferentes níveis de abstração.
 
-##### Contexto (Context) - Nível 1:
+### Contexto (Context) - Nível 1:
+
 <div align="center">
 
 ![Figura 5: Modelo C4 (Context)](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4Contexto.png)
@@ -86,25 +87,25 @@ _Figura 5: Modelo C4 (Context)_
 - **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
 - **integração com gemini (sistema)**: o serviço de integração é responsável por obter insights personalizados.
 
-##### Contêineres (Containers) - Nível 2:
+### Contêineres (Containers) - Nível 2:
 
 <!-- Continuar: Implementar o Contêineres (Containers) - Nível 2 -->
 
-##### Componentes (Components) - Nível 3:
+### Componentes (Components) - Nível 3:
 
 <!-- Continuar: Implementar o Componentes (Components) - Nível 3 -->
 
 ---
 
-### 2.3. Stack Tecnológica
+# 2.3. Stack Tecnológica
 
-#### 2.3.1. Linguagens de Programação
+## 2.3.1. Linguagens de Programação
 
 **Javascript**: Uma linguagem versátil para desenvolvimento de software em uma variedade de contextos e aplicações. Possui flexibilidade e capacidade de criar interfaces de usuários interativas e dinâmicas.
 
 **Typescript**: Utilizado pelo NextJS<sup>[17]</sup> com compatibilidade ao Javascript. Oferece os benefícios da tipagem estática, permitindo a escrita de códigos mais legível e escalável.
 
-#### 2.3.2. Frameworks e Bibliotecas
+## 2.3.2. Frameworks e Bibliotecas
 
 **Clerk<sup>[3]</sup>**: Conjunto completo de interfaces de usuário incorporáveis, APIs flexíveis e painéis de administração para autenticar e gerenciar seus usuários.
 
@@ -126,7 +127,7 @@ _Figura 5: Modelo C4 (Context)_
 
 **Zod<sup>[31]</sup>**: Permite definir tipos de dados utilizando uma sintaxe concisa, garantindo que apenas dados válidos sejam aceitos.
 
-#### 2.3.3. Ferramentas de Desenvolvimento e Gestão de Projetos
+## 2.3.3. Ferramentas de Desenvolvimento e Gestão de Projetos
 
 **Conventional Commits 1.0.0<sup>[4]</sup>**: Fornece um conjunto fácil de regras para criar um histórico de commit explícito.
 
@@ -166,7 +167,7 @@ _Figura 5: Modelo C4 (Context)_
 
 ---
 
-### 2.4. Considerações de Segurança
+# 2.4. Considerações de Segurança
 
 **Autenticação Segura**: Utilizar métodos de autenticação para garantir que o usuário tenha acesso seguro à sua conta. Isso inclui a verificação de sua identidade protegida por técnicas de autenticação. É utilizado a integração com a tecnologia Clerk<sup>[3]</sup> para garantir o método de autenticação segura.
 
