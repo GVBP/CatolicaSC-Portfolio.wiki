@@ -15,21 +15,21 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 <!-- Continuar: Implementar os RFs -->
 
-**(RF1)**: .
+> **(RF1)**: .
 
 ### Requisitos Não-Funcionais (RNF):
 
-**Segurança (RNF1)**: O sistema deve garantir um acesso seguro ao usuário por meio da autenticação.
-
-**Usabilidade (RNF2)**: O sistema deve ter uma interface de usuário intuitiva e amigável, facilitando a navegação e o uso por parte dos usuários.
-
-**Desempenho (RNF3)**: O sistema deve ser capaz de manter um desempenho imediato nas respostas das operações.
-
-**Manutenção (RNF4)**: O sistema deve ser fácil de manter e atualizar, com processos claros para implementar correções de bugs, adicionar recursos e garantir a compatibilidade com atualizações de sistemas operacionais e navegadores.
-
-**Linguagens de Programação (RNF5)**: O sistema deve ser desenvolvido utilizando a tecnologia NextJS, incluindo a interface do usuário e a lógica de negócios no lado do cliente e servidor.
-
-**Banco de Dados (RNF6)**: O sistema deve utilizar o PostgreSQL como banco de dados principal para armazenamento e gerenciamento de dados.
+> **Segurança (RNF1)**: O sistema deve garantir um acesso seguro ao usuário por meio da autenticação.
+> 
+> **Usabilidade (RNF2)**: O sistema deve ter uma interface de usuário intuitiva e amigável, facilitando a navegação e o uso por parte dos usuários.
+> 
+> **Desempenho (RNF3)**: O sistema deve ser capaz de manter um desempenho imediato nas respostas das operações.
+> 
+> **Manutenção (RNF4)**: O sistema deve ser fácil de manter e atualizar, com processos claros para implementar correções de bugs, adicionar recursos e garantir a compatibilidade com atualizações de sistemas operacionais e navegadores.
+> 
+> **Linguagens de Programação (RNF5)**: O sistema deve ser desenvolvido utilizando a tecnologia NextJS, incluindo a interface do usuário e a lógica de negócios no lado do cliente e servidor.
+> 
+> **Banco de Dados (RNF6)**: O sistema deve utilizar o PostgreSQL como banco de dados principal para armazenamento e gerenciamento de dados.
 
 ## 2.1.2. Representação dos Requisitos
 
@@ -189,69 +189,69 @@ A **Figura 10** descreve a funcionalidade de Assinatura, detalhando a interaçã
 
 ## 2.3.1. Linguagens de Programação
 
-**Javascript**: Uma linguagem versátil para desenvolvimento de software em uma variedade de contextos e aplicações. Possui flexibilidade e capacidade de criar interfaces de usuários interativas e dinâmicas.
-
-**Typescript**: Utilizado pelo NextJS<sup>[17]</sup> com compatibilidade ao Javascript. Oferece os benefícios da tipagem estática, permitindo a escrita de códigos mais legível e escalável.
+> **Javascript**: Uma linguagem versátil para desenvolvimento de software em uma variedade de contextos e aplicações. Possui flexibilidade e capacidade de criar interfaces de usuários interativas e dinâmicas.
+> 
+> **Typescript**: Utilizado pelo NextJS<sup>[17]</sup> com compatibilidade ao Javascript. Oferece os benefícios da tipagem estática, permitindo a escrita de códigos mais legível e escalável.
 
 ## 2.3.2. Frameworks e Bibliotecas
 
-**Clerk<sup>[3]</sup>**: Conjunto completo de interfaces de usuário incorporáveis, APIs flexíveis e painéis de administração para autenticar e gerenciar seus usuários.
-
-**Gemini<sup>[8]</sup>**: Um chatbot desenvolvido pela Google.
-
-**NextJS<sup>[17]</sup>**: Permite a construção de sistemas eficientes e escaláveis.
-
-**PostgreSQL<sup>[20]</sup>**: Ideal para aplicações que requerem armazenamento de grandes volumes de dados.
-
-**Prisma<sup>[22]</sup>**: Um ORM (Object-Relational Mapping) que ajuda a criar aplicações mais rapidamente e cometer menos erros com um kit de ferramentas de banco de dados opensource, como PostgreSQL.
-
-**React Hook Form<sup>[23]</sup>**: Ajuda a gerenciar formulários complexos.
-
-**Shadcn<sup>[24]</sup>**: Componentes projetados que adicionar aos aplicativos.
-
-**Stripe<sup>[26]</sup>**: Oferece processamento de pagamentos online e presenciais, bem como soluções financeiras para empresas de todos os portes.
-
-**Tailwind CSS<sup>[27]</sup>**: Facilita o design responsivo e estilização rápida de componentes web.
-
-**Zod<sup>[31]</sup>**: Permite definir tipos de dados utilizando uma sintaxe concisa, garantindo que apenas dados válidos sejam aceitos.
+> **Clerk<sup>[3]</sup>**: Conjunto completo de interfaces de usuário incorporáveis, APIs flexíveis e painéis de administração para autenticar e gerenciar seus usuários.
+> 
+> **Gemini<sup>[8]</sup>**: Um chatbot desenvolvido pela Google.
+> 
+> **NextJS<sup>[17]</sup>**: Permite a construção de sistemas eficientes e escaláveis.
+> 
+> **PostgreSQL<sup>[20]</sup>**: Ideal para aplicações que requerem armazenamento de grandes volumes de dados.
+> 
+> **Prisma<sup>[22]</sup>**: Um ORM (Object-Relational Mapping) que ajuda a criar aplicações mais rapidamente e cometer menos erros com um kit de ferramentas de banco de dados opensource, como PostgreSQL.
+> 
+> **React Hook Form<sup>[23]</sup>**: Ajuda a gerenciar formulários complexos.
+> 
+> **Shadcn<sup>[24]</sup>**: Componentes projetados que adicionar aos aplicativos.
+> 
+> **Stripe<sup>[26]</sup>**: Oferece processamento de pagamentos online e presenciais, bem como soluções financeiras para empresas de todos os portes.
+> 
+> **Tailwind CSS<sup>[27]</sup>**: Facilita o design responsivo e estilização rápida de componentes web.
+> 
+> **Zod<sup>[31]</sup>**: Permite definir tipos de dados utilizando uma sintaxe concisa, garantindo que apenas dados válidos sejam aceitos.
 
 ## 2.3.3. Ferramentas de Desenvolvimento e Gestão de Projetos
 
-**Conventional Commits 1.0.0<sup>[4]</sup>**: Fornece um conjunto fácil de regras para criar um histórico de commit explícito.
-
-**Cypress<sup>[5]</sup>**: Uma ferramente de automação de teste E2E.
-
-**ESLint<sup>[6]</sup>**: O ESLint é um linter, uma ferramenta de análise estática, para as linguagens Javascript e Typescript.
-
-**git-commit-msg-linter<sup>[9]</sup>**: Utilizado em conjunto com o Conventional Commits para padronizar as mensagens enviadas durante os commits.
-
-**Github Actions<sup>[10]</sup>**: Facilita a execução de testes, a construção de artefatos, a implementação de aplicativos e a automação de tarefas repetitivas, garantindo que o código seja sempre testado e pronto para produção.
-
-**GitHub Project**: Com recursos como quadros Kanban, ele facilita a visualização do fluxo de trabalho e a colaboração entre os membros da equipe.
-
-**Git Hooks<sup>[11]</sup>**: Utilizado com o Husky e lint-staged, aplicado como gancho do lado do cliente ao realizar o commit.
-
-**Husky<sup>[12]</sup>**: Melhora os commits com o lint automático das mensagens de commit, código e testes ao fazer commit ou push.
-
-**Jest<sup>[13]</sup>**: Um framework de teste em JavaScript projetado para garantir a correção de qualquer código JavaScript.
-
-**Kanban**: Ajuda a equipe a visualizar tarefas, limitar o trabalho em progresso e melhorar continuamente os processos de desenvolvimento
-
-**lint-staged<sup>[14]</sup>**: Execute linters em arquivos git preparados para evitar de enviar erros para a base de código.
-
-**NeonDB<sup>[16]</sup>**: Uma plataforma sem servidor projetada para ajudar a criar aplicativos confiáveis ​​e escaláveis ​​com mais rapidez.
-
-**Prettier<sup>[21]</sup>**: Um formatador de código opinativo.
-
-**SonarCloud<sup>[25]</sup>**: Ajuda a manter a qualidade do código e a segurança, fornecendo feedback contínuo e recomendações para melhorias, essencial para manter a robustez do projeto.
-
-**TDD**: Assegura que o código atenda aos requisitos especificados e promove a criação de código mais limpo e menos propenso a erros, melhorando a qualidade e a manutenção do software
-
-**Vercel<sup>[29]</sup>**: A Vercel fornece ferramentas de desenvolvedor e infraestrutura de nuvem para criar, dimensionar e proteger uma web mais rápida e personalizada.
-
-**Visual Studio Code<sup>[30]</sup>**: Oferece recursos como autocompletar inteligente, depuração integrada, terminal embutido e uma vasta coleção de extensões.
-
-**Wiki do Github**: Útil para registrar informações importantes, guias de uso, decisões de design e outras documentações que ajudam a equipe a manter-se alinhada.
+> **Conventional Commits 1.0.0<sup>[4]</sup>**: Fornece um conjunto fácil de regras para criar um histórico de commit explícito.
+>
+> **Cypress<sup>[5]</sup>**: Uma ferramente de automação de teste E2E.
+>
+> **ESLint<sup>[6]</sup>**: O ESLint é um linter, uma ferramenta de análise estática, para as linguagens Javascript e Typescript.
+> 
+> **git-commit-msg-linter<sup>[9]</sup>**: Utilizado em conjunto com o Conventional Commits para padronizar as mensagens enviadas durante os commits.
+> 
+> **Github Actions<sup>[10]</sup>**: Facilita a execução de testes, a construção de artefatos, a implementação de aplicativos e a automação de tarefas repetitivas, garantindo que o código seja sempre testado e pronto para produção.
+> 
+> **GitHub Project**: Com recursos como quadros Kanban, ele facilita a visualização do fluxo de trabalho e a colaboração entre os membros da equipe.
+> 
+> **Git Hooks<sup>[11]</sup>**: Utilizado com o Husky e lint-staged, aplicado como gancho do lado do cliente ao realizar o commit.
+> 
+> **Husky<sup>[12]</sup>**: Melhora os commits com o lint automático das mensagens de commit, código e testes ao fazer commit ou push.
+> 
+> **Jest<sup>[13]</sup>**: Um framework de teste em JavaScript projetado para garantir a correção de qualquer código JavaScript.
+> 
+> **Kanban**: Ajuda a equipe a visualizar tarefas, limitar o trabalho em progresso e melhorar continuamente os processos de desenvolvimento
+> 
+> **lint-staged<sup>[14]</sup>**: Execute linters em arquivos git preparados para evitar de enviar erros para a base de código.
+> 
+> **NeonDB<sup>[16]</sup>**: Uma plataforma sem servidor projetada para ajudar a criar aplicativos confiáveis ​​e escaláveis ​​com mais rapidez.
+> 
+> **Prettier<sup>[21]</sup>**: Um formatador de código opinativo.
+> 
+> **SonarCloud<sup>[25]</sup>**: Ajuda a manter a qualidade do código e a segurança, fornecendo feedback contínuo e recomendações para melhorias, essencial para manter a robustez do projeto.
+> 
+> **TDD**: Assegura que o código atenda aos requisitos especificados e promove a criação de código mais limpo e menos propenso a erros, melhorando a qualidade e a manutenção do software
+> 
+> **Vercel<sup>[29]</sup>**: A Vercel fornece ferramentas de desenvolvedor e infraestrutura de nuvem para criar, dimensionar e proteger uma web mais rápida e personalizada.
+> 
+> **Visual Studio Code<sup>[30]</sup>**: Oferece recursos como autocompletar inteligente, depuração integrada, terminal embutido e uma vasta coleção de extensões.
+> 
+> **Wiki do Github**: Útil para registrar informações importantes, guias de uso, decisões de design e outras documentações que ajudam a equipe a manter-se alinhada.
 
 </details>
 
