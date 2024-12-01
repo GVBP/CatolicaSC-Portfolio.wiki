@@ -14,51 +14,53 @@
 
 [6] ESLINT. Documentação. Disponível em: https://eslint.org/docs/v8.x/. Acesso em: 29 nov. 2024.
 
-[7] GEMINI. Documentação. Disponível em: https://ai.google.dev/gemini-api/docs?hl=pt-br. Acesso em: 29 nov. 2024.
+[7] FIGMA. Documentação. Disponível em: https://www.figma.com/pt-br/. Acesso em: 29 nov. 2024.
 
-[8] GIT-COMMIT-MSG-LINTER. Documentação. Disponível em: https://www.npmjs.com/package/git-commit-msg-linter. Acesso em: 29 nov. 2024.
+[8] GEMINI. Documentação. Disponível em: https://ai.google.dev/gemini-api/docs?hl=pt-br. Acesso em: 29 nov. 2024.
 
-[9] GIT HOOKS. Documentação. Disponível em: https://git-scm.com/book/ms/v2/Customizing-Git-Git-Hooks. Acesso em: 29 nov. 2024.
+[9] GIT-COMMIT-MSG-LINTER. Documentação. Disponível em: https://www.npmjs.com/package/git-commit-msg-linter. Acesso em: 29 nov. 2024.
 
-[10] HUSKY. Documentação. Disponível em: https://www.npmjs.com/package/husky. Acesso em: 29 nov. 2024.
+[10] GIT HOOKS. Documentação. Disponível em: https://git-scm.com/book/ms/v2/Customizing-Git-Git-Hooks. Acesso em: 29 nov. 2024.
 
-[11] JEST. Documentação. Disponível em: https://jestjs.io/pt-BR/docs/getting-started. Acesso em: 29 nov. 2024.
+[11] HUSKY. Documentação. Disponível em: https://www.npmjs.com/package/husky. Acesso em: 29 nov. 2024.
 
-[12] LINT-STAGED. Documentação. Disponível em: https://www.npmjs.com/package/lint-staged/v/12.3.2. Acesso em: 29 nov. 2024.
+[12] JEST. Documentação. Disponível em: https://jestjs.io/pt-BR/docs/getting-started. Acesso em: 29 nov. 2024.
 
-[13] MIDDLEWARE. Documentação. Disponível em: ttps://nextjs.org/docs/app/building-your-application/routing/middleware. Acesso em: 29 nov. 2024.
+[13] LINT-STAGED. Documentação. Disponível em: https://www.npmjs.com/package/lint-staged/v/12.3.2. Acesso em: 29 nov. 2024.
 
-[14] NEONDB. Documentação. Disponível em: https://neon.tech/. Acesso em: 29 nov. 2024.
+[14] MIDDLEWARE. Documentação. Disponível em: ttps://nextjs.org/docs/app/building-your-application/routing/middleware. Acesso em: 29 nov. 2024.
 
-[15] NEXTJS. Documentação. Disponível em: https://nextjs.org/. Acesso em: 29 nov. 2024.
+[15] NEONDB. Documentação. Disponível em: https://neon.tech/. Acesso em: 29 nov. 2024.
 
-[16] NODEJS. Documentação. Disponível em: https://nodejs.org/pt. Acesso em: 29 nov. 2024.
+[16] NEXTJS. Documentação. Disponível em: https://nextjs.org/. Acesso em: 29 nov. 2024.
 
-[17] NPM. Documentação. Disponível em: https://www.npmjs.com/. Acesso em: 29 nov. 2024.
+[17] NODEJS. Documentação. Disponível em: https://nodejs.org/pt. Acesso em: 29 nov. 2024.
 
-[18] POSTGRESQL. Documentação. Disponível em: https://www.postgresql.org/. Acesso em: 29 nov. 2024.
+[18] NPM. Documentação. Disponível em: https://www.npmjs.com/. Acesso em: 29 nov. 2024.
 
-[19] PRETTIER. Documentação. Disponível em: https://prettier.io/. Acesso em: 29 nov. 2024.
+[19] POSTGRESQL. Documentação. Disponível em: https://www.postgresql.org/. Acesso em: 29 nov. 2024.
 
-[20] PRISMA. Documentação. Disponível em: https://www.prisma.io/. Acesso em: 29 nov. 2024.
+[20] PRETTIER. Documentação. Disponível em: https://prettier.io/. Acesso em: 29 nov. 2024.
 
-[21] REACT HOOK FORM. Documentação. Disponível em: https://react-hook-form.com/. Acesso em: 29 nov. 2024.
+[21] PRISMA. Documentação. Disponível em: https://www.prisma.io/. Acesso em: 29 nov. 2024.
 
-[22] SHADCN. Documentação. Disponível em: https://ui.shadcn.com/. Acesso em: 29 nov. 2024.
+[22] REACT HOOK FORM. Documentação. Disponível em: https://react-hook-form.com/. Acesso em: 29 nov. 2024.
 
-[23] SONARCLOUD. Documentação. Disponível em: https://sonarcloud.io/. Acesso em: 29 nov. 2024.
+[23] SHADCN. Documentação. Disponível em: https://ui.shadcn.com/. Acesso em: 29 nov. 2024.
 
-[24] STRIPE. Documentação. Disponível em: https://stripe.com/br. Acesso em: 29 nov. 2024.
+[24] SONARCLOUD. Documentação. Disponível em: https://sonarcloud.io/. Acesso em: 29 nov. 2024.
 
-[25] TAILWIND CSS. Documentação. Disponível em: https://tailwindcss.com/. Acesso em: 29 nov. 2024.
+[25] STRIPE. Documentação. Disponível em: https://stripe.com/br. Acesso em: 29 nov. 2024.
 
-[26] TYPESCRIPT. Documentação. Disponível em: https://www.typescriptlang.org/. Acesso em: 29 nov. 2024.
+[26] TAILWIND CSS. Documentação. Disponível em: https://tailwindcss.com/. Acesso em: 29 nov. 2024.
 
-[27] VERCEL. Documentação. Disponível em: https://vercel.com. Acesso em: 29 nov. 2024.
+[27] TYPESCRIPT. Documentação. Disponível em: https://www.typescriptlang.org/. Acesso em: 29 nov. 2024.
 
-[28] VS CODE. Documentação. Disponível em: https://code.visualstudio.com/docs. Acesso em: 29 nov. 2024.
+[28] VERCEL. Documentação. Disponível em: https://vercel.com. Acesso em: 29 nov. 2024.
 
-[29] ZOD. Documentação. Disponível em: https://zod.dev/. Acesso em: 29 nov. 2024.
+[29] VS CODE. Documentação. Disponível em: https://code.visualstudio.com/docs. Acesso em: 29 nov. 2024.
+
+[30] ZOD. Documentação. Disponível em: https://zod.dev/. Acesso em: 29 nov. 2024.
 
 </details>
 
