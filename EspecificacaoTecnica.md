@@ -60,11 +60,13 @@ _Figura 4: Visão Arquitetura Simples_
 
 </div>
 
-**Figura 4** ilustra uma visão simplificada da arquitetura inicial do sistema. Primeiramente, o cliente, por meio de um navegador, faz uma requisição para a aplicação com a expectativa de acessar as funcionalidades do sistema SmartFin. A aplicação, sendo monolítica, processa a requisição e busca atender às expectativas do usuário dentro do escopo de suas funcionalidades. A aplicação possuí componentes que trabalham em conjunto para processar as requisições do usuário. Esses componentes, representados na Figura 4, são divididos em três camadas:
+A **Figura 4** apresenta uma visão simplificada da arquitetura inicial do sistema SmartFin. Nesse modelo, o cliente interage com o sistema através de um navegador, enviando requisições à aplicação com o objetivo de acessar suas funcionalidades.
 
-- **camada de interface gráfica**: responsável pela interface visual e por algumas regras de negócio executadas no navegador, utilizando HTML e JavaScript;
-- **camada de serviço**: tem por objetivo conectar a aplicação a serviços internos e externos, incluindo a comunicação com a terceira camada;
-- **camada de acesso aos dados**: representa o banco de dados, no qual as informações são armazenadas e recuperadas conforme necessário.
+A aplicação, estruturada de forma monolítica, processa essas requisições de maneira integrada, atendendo às necessidades do usuário dentro do escopo das funcionalidades disponíveis. Para isso, a aplicação é composta por componentes organizados em três camadas principais, que trabalham de forma colaborativa:
+
+- **camada de interface gráfica (frontend)**: responsável pela interação direta com o usuário, implementando a interface visual e algumas regras de negócio executadas diretamente no navegador, utilizando tecnologias como HTML e JavaScript.
+- **camada de serviço (backend)**: conecta a aplicação a serviços internos e externos, intermediando as requisições entre o frontend e os sistemas ou módulos que suportam as funcionalidades da aplicação.
+- **camada de acesso aos dados (persistência)**: representa o banco de dados, onde todas as informações do sistema são armazenadas e recuperadas conforme necessário para suportar as operações da aplicação.
 
 ## 2.2.2. Padrões de Arquitetura
 
@@ -88,13 +90,13 @@ _Figura 5: Modelo C4 (Context)_
 
 </div>
 
-**Figura 5** ilustra o diagrama de contexto do sistema SmartFin, destacando os principais atores externos e suas interações com o sistema, são eles:
+A **Figura 5** apresenta o diagrama de contexto do sistema SmartFin, destacando os principais atores externos e suas respectivas interações com o sistema. Os elementos identificados são:
 
-- **cliente (pessoa)**: utiliza um navegador web para interagir com o sistema SmartFin e deve possuir uma conta de acesso;
-- **controle financeiro pessoal (aplicação)**: no centro do diagrama, a aplicação SmartFin é responsável por processar as requisições recebidas. Permite ao usuário, registrar lançamentos e visualizar o relatório financeiro;
-- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
-- **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
-- **integração com gemini (sistema)**: o serviço de integração é responsável por obter insights personalizados.
+- **cliente (pessoa)**: o usuário final que utiliza um navegador web para acessar o SmartFin. Para interagir com o sistema, o cliente deve possuir uma conta de acesso, podendo registrar e acompanhar despesas, receitas e investimentos, além de visualizar relatórios financeiros.
+- **controle financeiro pessoal (aplicação)**: no centro do diagrama, representa o núcleo do SmartFin, responsável por processar todas as requisições dos usuários. Ele permite registrar transações financeiras e acessar relatórios personalizados.
+- **integração com clerk (sistema)**: gerencia a autenticação e o controle de contas dos usuários, garantindo um acesso seguro e confiável.
+- **integração com stripe (sistema)**: possibilita o gerenciamento de pagamentos e assinaturas, oferecendo suporte ao modelo de serviços premium do SmartFin.
+- **integração com gemini (sistema)**: fornece insights financeiros personalizados com base nos dados do cliente, auxiliando na tomada de decisões e no planejamento financeiro.
 
 ### Contêineres (Containers) - Nível 2:
 
@@ -106,19 +108,17 @@ _Figura 6: Modelo C4 (Containers)_
 
 </div>
 
-**Figura 6** ilustra o diagrama de contêineres do sistema financeiro pessoal SmartFin, destacando a arquitetura interna e as interações entre os principais contêineres, que são:
+A **Figura 6** apresenta o diagrama de contêineres do sistema financeiro pessoal SmartFin, detalhando sua arquitetura interna e as interações entre os principais contêineres. Os componentes destacados são:
 
-- **cliente (pessoa)**: o usuário que interage com o sistema através do aplicativo de página única. Este cliente possui uma conta de acesso que permite registrar despesas e visualizar relatórios financeiros;
-- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **aplicação**: este componente é desenvolvido com a tecnologia nextjs. Ele processa as requisições do aplicativo de página única, executa a lógica de negócios necessária e coordena as operações com os outros componentes, como o banco de dados e a comunicação com os demais serviços;
-- **base de dados**: utilizando o postgresql, este componente armazena os dados do sistema, incluindo dados dos usuários e seus lançamentos. Ele responde às requisições da aplicação para ler e gravar dados conforme necessário;
-- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
-- **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
-- **integração com gemini (sistema)**: o serviço de integração é responsável por obter insights personalizados.
+- **cliente (pessoa)**: o usuário final do sistema, que interage por meio de uma aplicação de página única. O cliente possui uma conta de acesso que permite registrar e acompanhar despesas, receitas e investimentos, além de visualizar relatórios financeiros personalizados.
+- **aplicação de página única (frontend)**: o frontend do sistema, implementado como uma Single Page Application (SPA), oferece uma interface gráfica intuitiva. Ele permite que o cliente envie requisições à aplicação principal e receba dados para exibição, como gráficos e relatórios financeiros.
+- **aplicação (backend)**: desenvolvida com Next.js, é o núcleo da lógica de negócios do sistema. Este componente processa as requisições do frontend, gerencia as regras de negócio, coordena interações com o banco de dados e integrações com serviços externos.
+- **base de dados**: utilizando PostgreSQL, armazena todos os dados do sistema, como informações de usuários, transações financeiras e configurações. Esse componente é responsável por garantir persistência e consistência de dados.
+- **integração com clerk**: responsável por gerenciar a autenticação de usuários e o controle de acesso, garantindo uma experiência de login segura e eficiente.
+- **integração com stripe**: encarregado do gerenciamento de pagamentos e assinaturas, possibilitando ao cliente acessar serviços premium e controlar a assinatura do sistema.
+- **integração com gemini**: provê insights financeiros personalizados, com base nos dados do usuário, auxiliando na tomada de decisões financeiras mais assertivas.
 
 ### Componentes (Components) - Nível 3:
-
-<!-- Continuar: Implementar o Componentes (Components) - Nível 3 -->
 
 O diagrama de componentes ilustra como um contêiner é formado por diferentes componentes, indicando suas responsabilidades individuais e detalhes específicos de tecnologia ou implementação. As figuras 7, 8, 9 e 10 a seguir são representações detalhadas, divididas em partes, do contêiner Aplicação.
 
@@ -130,11 +130,11 @@ _Figura 7: Modelo C4 (Components) - Parte 1 - Login_
 
 </div>
 
-**Figura 7** ilustra a funcionalidade de Login, detalhando a interação entre os componentes envolvidos na autenticação dos usuários, sendo:
+A **Figura 7** detalha a funcionalidade de Login, ilustrando a interação entre os principais componentes envolvidos no processo de autenticação dos usuários. Os elementos descritos são:
 
-- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **sign in (controller)**: implementado em javascript, este controlador recebe as credenciais de login do aplicativo de página única, valida-as e permite que o usuário acesse o sistema se as credenciais forem corretas.
-- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
+- **aplicativo de página única (frontend)**: o frontend do sistema, implementado como uma Single Page Application (SPA), oferece a interface gráfica que permite ao cliente inserir suas credenciais. As requisições geradas no navegador são enviadas ao backend, e as respostas, como mensagens de erro ou sucesso, são exibidas ao usuário.
+- **sign-in controller (backend)**: desenvolvido em JavaScript, este controlador recebe e processa as credenciais de login enviadas pelo frontend. Ele é responsável por validar as informações e autenticar o usuário, concedendo acesso ao sistema caso as credenciais estejam corretas.
+- **integração com clerk (sistema externo)**: atua como um serviço de autenticação externo, responsável por validar as credenciais, gerenciar contas de usuários e fornecer tokens ou informações adicionais para concluir o processo de login de forma segura.
 
 <div align="center">
 
@@ -144,12 +144,12 @@ _Figura 8: Modelo C4 (Components) - Parte 2 - Dashboard_
 
 </div>
 
-**Figura 8** ilustra a funcionalidade da Dashboard, detalhando a visualização gráfica de relatórios. Os componentes são:
+A **Figura 8** detalha a funcionalidade da Dashboard, descrevendo os componentes envolvidos na geração e exibição de relatórios gráficos e insights financeiros. Os elementos identificados são:
 
-- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **dashboard (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para visualizar relatórios gráficos, além de solicitar uma análise das transações realizadas no mês informado. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados ou solicita a geração de uma análise do mês selecionado para o modelo de ia;
-- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas, despesas e investimentos dos usuários e outros dados financeiros necessários para a geração de relatórios gráficos. Os serviços de transações leem e escrevem dados na base de dados.
-- **integração com gemini (sistema)**: o serviço de integração é responsável por retornar insights personalizados com base na análise dos registros mensal lançados pelo cliente.
+- **aplicativo de página única (frontend)**: o frontend do sistema, implementado como uma Single Page Application (SPA), oferece uma interface gráfica intuitiva para o cliente. Ele envia requisições ao backend para obter dados financeiros e exibir relatórios gráficos, gráficos interativos e insights personalizados.
+- **dashboard controller (backend)**: desenvolvido em JavaScript, este controlador gerencia as requisições do frontend para exibir relatórios. Ele valida as solicitações dos usuários, coordena a obtenção de dados da base de dados e pode acionar a integração com um modelo de IA para gerar análises avançadas das transações realizadas no período selecionado.
+- **base de dados**: utilizando PostgreSQL, armazena informações sobre receitas, despesas, investimentos e outros dados financeiros necessários para a geração de relatórios. Este componente é consultado para leitura e escrita de dados, sendo essencial para alimentar a dashboard.
+- **integração com gemini (sistema externo)**: um serviço de análise avançada que retorna insights personalizados com base nas transações mensais do cliente. Esses insights são apresentados na dashboard como recomendações ou padrões financeiros relevantes.
 
 <div align="center">
 
@@ -159,11 +159,11 @@ _Figura 9: Modelo C4 (Components) - Parte 3 - Transações_
 
 </div>
 
-**Figura 9** ilustra a funcionalidade da Transação, detalhando a visualização do lançamento de receitas, despesas ou investimentos. Os componentes são:
+A **Figura 9** descreve a funcionalidade de Transações, detalhando o fluxo de registro e visualização de receitas, despesas e investimentos no sistema. Os componentes envolvidos são:
 
-- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **transações (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para registrar os tipos de despesa, receita ou investimento. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados;
-- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas, despesas e investimentos dos usuários. Os serviços de transações leem e escrevem dados na base de dados.
+- **aplicativo de página única (frontend)**: o frontend do sistema, implementado como uma Single Page Application (SPA), oferece ao cliente uma interface gráfica para registrar e visualizar transações financeiras. Por meio do navegador, o cliente envia requisições ao backend e recebe respostas para exibir informações atualizadas.
+- **transações controller (backend)**: desenvolvido em JavaScript, este controlador gerencia as solicitações para registrar transações. Ele valida os dados enviados pelo frontend, como o tipo de transação (despesa, receita ou investimento), e os encaminha para armazenamento na base de dados. Além disso, pode retornar informações para confirmar ou exibir os registros.
+- **base de dados**: utilizando PostgreSQL, este componente armazena todas as informações de transações financeiras dos usuários, como receitas, despesas e investimentos. Ele é acessado pelo Transações Controller para gravar novas entradas ou buscar dados para exibição no frontend.
 
 <div align="center">
 
@@ -173,12 +173,12 @@ _Figura 10: Modelo C4 (Components) - Parte 4 - Assinaturas_
 
 </div>
 
-**Figura 10** ilustra a funcionalidade da Assinatura, detalhando a interação entre os componentes envolvidos na assinatura dos usuários, sendo:
+A **Figura 10** descreve a funcionalidade de Assinatura, detalhando a interação entre os componentes responsáveis pelo gerenciamento e pagamento das assinaturas dos usuários no sistema. Os componentes destacados são:
 
-- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **assinatura (controller)**: implementado em javascript, este controlador recebe a credencial do usuário autenticado, valida-as informações necessárias e redireciona para a tela de chekout do stripe.
-- **integração com stripe (sistema)**: o serviço de integração é responsável por gerenciar o pagamento das assinaturas, retornando em tempo real as atualizações sobre o status de pagamento das assinaturas do cliente para a aplicação smartfin, por meio de um webhook.
-- **integração com clerk (sistema)**: o serviço de integração é responsável por manter as informações das assinaturas dos clientes atualizadas em tempo real.
+- **aplicativo de página única (frontend)**: implementado como uma Single Page Application (SPA), este componente oferece ao cliente uma interface gráfica intuitiva para gerenciar assinaturas. Por meio do navegador web, o cliente pode acessar informações sobre sua assinatura, realizar alterações e iniciar o processo de pagamento.
+- **assinatura controller (backend)**: desenvolvido em JavaScript, este controlador gerencia as solicitações relacionadas às assinaturas. Ele recebe as credenciais do usuário autenticado, valida os dados necessários e redireciona o cliente para a tela de checkout do Stripe. Após o processamento do pagamento, o controlador atualiza o status da assinatura no sistema.
+- **integração com stripe (sistema externo)**: este serviço gerencia o processamento dos pagamentos das assinaturas. Ele fornece uma tela de checkout segura e comunica, em tempo real, atualizações sobre o status do pagamento por meio de webhooks enviados ao sistema SmartFin.
+- **integração com clerk (sistema externo)**: este serviço mantém as informações das assinaturas dos clientes sincronizadas e atualizadas em tempo real, garantindo que o status de acesso ao sistema esteja sempre alinhado com a situação de pagamento.
 
 </details>
 
