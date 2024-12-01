@@ -49,19 +49,41 @@ Nesta seção, é abordado a representação dos Requisitos Funcionais (RFs) por
 
 <!-- Continuar: Implementar os 2UC's -->
 
+O diagrama de caso de uso está dividido em 3UC's.
+
 <div align="center">
 
-![Figura 1: Caso de Uso do SmartFin](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/uc_smartfin.png)
+![Figura 1: Caso de Uso do Clerk, Dashboard e Gemini](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/uc_clerk_dashboard_gemini.png)
 
-_Figura 1: Caso de Uso do SmartFin_
+_Figura 1: Caso de Uso do Clerk, Dashboard e Gemini_
 
 </div>
 
-A **Figura 1**, apresenta uma visão geral dos requisitos funcionais do sistema SmartFin. O sistema permite que o cliente realize login e logout de maneira segura por meio do serviço de **integração com o Clerk (UC001)**, garantindo a validação de credenciais e o gerenciamento de sessão para um acesso protegido às suas informações financeiras.
+A **Figura 1**, apresenta uma visão parcial dos requisitos funcionais do sistema SmartFin. O sistema permite que o cliente realize login e logout de maneira segura por meio do serviço de **integração com o Clerk (UC001)**, garantindo a validação de credenciais e o gerenciamento de sessão para um acesso protegido às suas informações financeiras.
 
 Na interface principal, a **Dashboard Financeira (UC002)** oferece relatórios gráficos interativos, proporcionando ao usuário uma visão detalhada de suas receitas, despesas e investimentos em períodos específicos, como mensal, facilitando a análise financeira e a tomada de decisões. Além disso, a dashboard também oferece **Insights Financeiros (UC003)** personalizados, gerados pela integração com o sistema Gemini, que fornece recomendações baseadas nas transações registradas, ajudando o usuário a otimizar sua gestão financeira.
 
+<div align="center">
+
+![Figura 2: Caso de Uso do Clerk, Transações e Assinatura](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/uc_clerk_transacaoes_assinatura.png)
+
+_Figura 2: Caso de Uso do Clerk, Transações e Assinatura_
+
+</div>
+
+A **Figura 2**, apresenta uma visão parcial dos requisitos funcionais do sistema SmartFin. O sistema permite que o cliente realize login e logout de maneira segura por meio do serviço de **integração com o Clerk (UC001)**, garantindo a validação de credenciais e o gerenciamento de sessão para um acesso protegido às suas informações financeiras.
+
 Para o **Controle de Transações (UC004)**, o sistema permite que o cliente registre, edite e exclua transações financeiras, categorizadas como receitas, despesas ou investimentos, com detalhes como data, categoria, descrição e valor, proporcionando um controle completo sobre seus lançamentos financeiros. O **Controle de Assinatura (UC005)** permite que o cliente visualize o status da sua assinatura, faça compras, alterações ou cancelamentos, sendo redirecionado para o checkout seguro do Stripe durante o processo de pagamento.
+
+<div align="center">
+
+![Figura 3: Caso de Uso do Clerk, Pagamento](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/uc_clerk_pagamento.png)
+
+_Figura 3: Caso de Uso do Clerk, Pagamento_
+
+</div>
+
+A **Figura 3**, apresenta uma visão parcial dos requisitos funcionais do sistema SmartFin. O sistema permite que o cliente realize login e logout de maneira segura por meio do serviço de **integração com o Clerk (UC001)**, garantindo a validação de credenciais e o gerenciamento de sessão para um acesso protegido às suas informações financeiras.
 
 Por fim, o **Processamento de Pagamento com Stripe (UC006)** garante que as transações de pagamento sejam realizadas de maneira segura e eficiente, utilizando webhooks para assegurar a sincronização em tempo real do status da assinatura, com a atualização automática das informações no serviço Clerk após a confirmação do pagamento ou cancelamento.
 
