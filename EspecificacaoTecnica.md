@@ -4,7 +4,7 @@ Essa aplicação abordará uma arquitetura geral monolítica, utilizando como te
 
 ---
 
-<details open>
+<details>
 <summary><h1>2.1. Requisitos de Software</h1></summary>
 
 A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [2.1.2. Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
@@ -45,7 +45,7 @@ O diagrama de caso de uso está dividido em 2UC's.
 
 ---
 
-<details open>
+<details>
 <summary><h1>2.2. Considerações de Design</h1></summary>
 
 Nesta seção, é explorado as considerações de design que guiarão o desenvolvimento do aplicativo SmartFin, além disso, terá aspectos relacionados à usabilidade, experiência do usuário, arquitetura de software e design visual. O banco será disponibilizado via cloud por meio da plataforma NeonDB<sup>[16]</sup>.
@@ -108,7 +108,7 @@ _Figura 5: Modelo C4 (Context)_
 
 ---
 
-<details open>
+<details>
 <summary><h1>2.3. Stack Tecnológica</h1></summary>
 
 ## 2.3.1. Linguagens de Programação
