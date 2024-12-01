@@ -1,12 +1,12 @@
 ## 2. Especificação Técnica
 
-Essa aplicação abordará uma arquitetura geral monolítica, utilizando como tecnologia o NextJS<sup>[17]</sup>, que é um um framework React com foco em produção e eficiência criado e mantido pelos engenheiros da Vercel<sup>[29]</sup>. A representação de design segue o modelo C4, com as três principais camadas, contexto, contêiner e componentes sendo representadas nesse documento, na seção [Modelos C4](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#modelos-c4).
+Essa aplicação abordará uma arquitetura geral monolítica, utilizando como tecnologia o NextJS<sup>[17]</sup>, que é um um framework React com foco em produção e eficiência criado e mantido pelos engenheiros da Vercel<sup>[29]</sup>. A representação de design segue o modelo C4, com as três principais camadas, contexto, contêiner e componentes sendo representadas nesse documento, na seção [Modelos C4](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#223-modelos-c4).
 
 ---
 
 ### 2.1. Requisitos de Software
 
-A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#representação-dos-requisitos).
+A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
 
 #### 2.1.1. Lista de Requisitos
 
