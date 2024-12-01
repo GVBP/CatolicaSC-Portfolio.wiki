@@ -1,3 +1,7 @@
+<!-- Páginas que contém referências: -->
+<!-- https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica -->
+<!-- https://github.com/GVBP/CatolicaSC-Portfolio/wiki/ProximosPassos -->
+
 <details open>
 
 <summary><h2>Referências</h2></summary>
