@@ -15,7 +15,7 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 > **Autenticação e Gerenciamento com Clerk (RF1)**: O sistema deve permitir que o cliente realize login e logout de forma segura, utilizando o serviço de integração Clerk. Deve garantir a validação de credenciais, gerenciamento de sessão e proteção do acesso às funcionalidades do sistema.
 >
-> **Dashboard Financeira (RF2)**: O sistema deve apresentar uma dashboard com relatórios gráficos interativos, detalhando receitas, despesas e investimentos dos usuários. Os relatórios devem ser gerados para períodos definidos, como anual e mensal, facilitando a análise financeira.
+> **Dashboard Financeira (RF2)**: O sistema deve apresentar uma dashboard com relatórios gráficos interativos, detalhando receitas, despesas e investimentos dos usuários. Os relatórios devem ser gerados para períodos definidos, como mensal, facilitando a análise financeira.
 >
 > **Insights Financeiros com IA (RF3)**: A dashboard deve fornecer insights financeiros personalizados, gerados por meio da integração com o sistema Gemini. Esses insights devem ser baseados nos registros de transações e oferecer recomendações úteis para o cliente.
 >
@@ -47,16 +47,23 @@ Nesta seção, é abordado a representação dos Requisitos Funcionais (RFs) por
 
 ### Diagrama de Caso de Uso:
 
-O diagrama de caso de uso está dividido em 2UC's.
-
 <!-- Continuar: Implementar os 2UC's -->
 
-O diagrama de caso de uso está dividido em 3UC's. Na figura 1, é ilustrado o caso de uso do acesso ao sistema. Com a disponibilidade do sistema, o usuário cadastra uma nova conta (UC001 - RF1) ou insere suas credenciais para acessar o sistema (UC001 - RF2). O sistema verifica as credenciais (UC003 - RF3) e redireciona o usuário para a página inicial.
+<div align="center">
 
-![Figura 1: Caso de Uso do Acesso ao Sistema](docs/uc_acesso_sistema.png)
-_Figura 1: Caso de Uso do Acesso ao Sistema_
+![Figura 1: Caso de Uso do SmartFin](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/uc_smartfin.png)
 
-Na figura 2, é ilustrado o caso de uso dos lançamentos. O usuário insere o cadastro do tipo de despesa e receita (UC004 - RF4), para registrar suas despesas e receitas de forma categorizada (UC005 - RF5) e cada registro inserido no sistema, é alterado o saldo atual automaticamente (UC006 - RF6). O usuário navega pelos lançamentos financeiros de meses anteriores (UC007 - RF7) e pode obter uma visualização gráfica com detalhes do seu resultado mensal (UC008 - RF8), ambos os requisitos utilizam a funcionalidade que consulta a base de dados para obter todos ou parte dos lançamentos registrados no sistema (UC009 - RF9).
+_Figura 1: Caso de Uso do SmartFin_
+
+</div>
+
+A **Figura 1**, apresenta uma visão geral dos requisitos funcionais do sistema SmartFin. O sistema permite que o cliente realize login e logout de maneira segura por meio do serviço de **integração com o Clerk (UC001)**, garantindo a validação de credenciais e o gerenciamento de sessão para um acesso protegido às suas informações financeiras.
+
+Na interface principal, a **Dashboard Financeira (UC002)** oferece relatórios gráficos interativos, proporcionando ao usuário uma visão detalhada de suas receitas, despesas e investimentos em períodos específicos, como mensal, facilitando a análise financeira e a tomada de decisões. Além disso, a dashboard também oferece **Insights Financeiros (UC003)** personalizados, gerados pela integração com o sistema Gemini, que fornece recomendações baseadas nas transações registradas, ajudando o usuário a otimizar sua gestão financeira.
+
+Para o **Controle de Transações (UC004)**, o sistema permite que o cliente registre, edite e exclua transações financeiras, categorizadas como receitas, despesas ou investimentos, com detalhes como data, categoria, descrição e valor, proporcionando um controle completo sobre seus lançamentos financeiros. O **Controle de Assinatura (UC005)** permite que o cliente visualize o status da sua assinatura, faça compras, alterações ou cancelamentos, sendo redirecionado para o checkout seguro do Stripe durante o processo de pagamento.
+
+Por fim, o **Processamento de Pagamento com Stripe (UC006)** garante que as transações de pagamento sejam realizadas de maneira segura e eficiente, utilizando webhooks para assegurar a sincronização em tempo real do status da assinatura, com a atualização automática das informações no serviço Clerk após a confirmação do pagamento ou cancelamento.
 
 </details>
 
