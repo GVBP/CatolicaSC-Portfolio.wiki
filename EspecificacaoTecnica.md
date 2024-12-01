@@ -1,12 +1,12 @@
 ## 2. Especificação Técnica
 
-Essa aplicação abordará uma arquitetura geral monolítica, utilizando como tecnologia o NextJS<sup>[17]</sup>, que é um um framework React com foco em produção e eficiência criado e mantido pelos engenheiros da Vercel<sup>[29]</sup>. A representação de design segue o modelo C4, com as três principais camadas, contexto, contêiner e componentes sendo representadas nesse documento, na seção [Modelos C4](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#223-modelos-c4).
+Essa aplicação abordará uma arquitetura geral monolítica, utilizando como tecnologia o NextJS<sup>[17]</sup>, que é um um framework React com foco em produção e eficiência criado e mantido pelos engenheiros da Vercel<sup>[29]</sup>. A representação de design segue o modelo C4, com as três principais camadas, contexto, contêiner e componentes sendo representadas nesse documento, na seção [2.2.3. Modelos C4](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#223-modelos-c4).
 
 ---
 
 ### 2.1. Requisitos de Software
 
-A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
+A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [2.1.2. Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
 
 #### 2.1.1. Lista de Requisitos
 
@@ -48,8 +48,6 @@ Nesta seção, é explorado as considerações de design que guiarão o desenvol
 
 #### 2.2.1. Visão Inicial da Arquitetura
 
-<!-- Continuar: Implementar a visão inicial da arquitetura -->
-
 ![Figura 4: Visão Arquitetura Simples](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/visao_arquitetura_simples.png)
 _Figura 4: Visão Arquitetura Simples_
 
@@ -72,8 +70,21 @@ Nesta seção, é apresentado os padrões de arquitetura selecionados para orien
 Os modelos C4<sup>[2]</sup> (Context, Containers, Components, Code) oferecem uma estrutura robusta para detalhar a arquitetura de um sistema em diferentes níveis de abstração.
 
 ##### Contexto (Context) - Nível 1:
+<div align="center">
 
-<!-- Continuar: Implementar o Contexto (Context) - Nível 1 -->
+![Figura 5: Modelo C4 (Context)](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4Contexto.png)
+
+_Figura 5: Modelo C4 (Context)_
+
+</div>
+
+**Figura 5** ilustra o diagrama de contexto do sistema SmartFin, destacando os principais atores externos e suas interações com o sistema, são eles:
+
+- **cliente (usuário)**: utiliza um navegador web para interagir com o sistema SmartFin e deve possuir uma conta de acesso;
+- **controle financeiro pessoal (aplicação)**: no centro do diagrama, a aplicação SmartFin é responsável por processar as requisições recebidas. Permite ao usuário, registrar lançamentos e visualizar o relatório financeiro;
+- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
+- **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
+- **integração com gemini (sistema)**: o serviço de integração é responsável por obter insights personalizados.
 
 ##### Contêineres (Containers) - Nível 2:
 
