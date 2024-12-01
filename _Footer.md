@@ -1,4 +1,4 @@
-<details>
+<details open>
 
 <summary><h2>Referências</h2></summary>
 
