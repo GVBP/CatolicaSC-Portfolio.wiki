@@ -4,19 +4,21 @@ O tema do projeto é o desenvolvimento de uma ferramenta de controle financeiro 
 
 ### Problemas a Resolver
 
-Os principais problemas a serem abordados são:
-
-- registrar e analisar entradas e saídas do dinheiro;
-- analisar os dados de forma clara e intuitiva;
-- oferecer insights personalizados com o monitoramento das movimentações, por meio de uma IA.
+> [!NOTE]
+> Os principais problemas a serem abordados são:
+>
+> - registrar e analisar entradas e saídas do dinheiro;
+> - analisar os dados de forma clara e intuitiva;
+> - oferecer insights personalizados com o monitoramento das movimentações, por meio de uma IA.
 
 ### Limitações
 
-É importante ressaltar as delimitações dos problemas que o projeto não abordará:
-
-- não exportará os dados para análise externa;
-- não terá integração com contas bancárias;
-- não importará transações e saldos externos ao aplicativo;
-- não oferecerá suporte aos demais idiomas, além do português brasileiro;
-- não oferecerá suporte de pesquisa/filtros para receitas, despesas ou investimentos lançados;
-- não será disponibilizado como uma aplicação móvel para dispositivos iOS e Android.
+> [!IMPORTANT]
+> É importante ressaltar as delimitações dos problemas que o projeto não abordará:
+> 
+> - não exportará os dados para análise externa;
+> - não terá integração com contas bancárias;
+> - não importará transações e saldos externos ao aplicativo;
+> - não oferecerá suporte aos demais idiomas, além do português brasileiro;
+> - não oferecerá suporte de pesquisa/filtros para receitas, despesas ou investimentos lançados;
+> - não será disponibilizado como uma aplicação móvel para dispositivos iOS e Android.
