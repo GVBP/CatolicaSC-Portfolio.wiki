@@ -90,7 +90,7 @@ _Figura 5: Modelo C4 (Context)_
 
 **Figura 5** ilustra o diagrama de contexto do sistema SmartFin, destacando os principais atores externos e suas interações com o sistema, são eles:
 
-- **cliente (usuário)**: utiliza um navegador web para interagir com o sistema SmartFin e deve possuir uma conta de acesso;
+- **cliente (pessoa)**: utiliza um navegador web para interagir com o sistema SmartFin e deve possuir uma conta de acesso;
 - **controle financeiro pessoal (aplicação)**: no centro do diagrama, a aplicação SmartFin é responsável por processar as requisições recebidas. Permite ao usuário, registrar lançamentos e visualizar o relatório financeiro;
 - **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
 - **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
@@ -99,6 +99,24 @@ _Figura 5: Modelo C4 (Context)_
 ### Contêineres (Containers) - Nível 2:
 
 <!-- Continuar: Implementar o Contêineres (Containers) - Nível 2 -->
+
+<div align="center">
+
+![Figura 6: Modelo C4 (Containers)](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ConteinerWeb.png)
+
+_Figura 6: Modelo C4 (Containers)_
+
+</div>
+
+**Figura 6** ilustra o diagrama de contêineres do sistema financeiro pessoal SmartFin, destacando a arquitetura interna e as interações entre os principais contêineres, que são:
+
+- **cliente (pessoa)**: o usuário que interage com o sistema através do aplicativo de página única. Este cliente possui uma conta de acesso que permite registrar despesas e visualizar relatórios financeiros;
+- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
+- **aplicação**: este componente é desenvolvido com a tecnologia nextjs. Ele processa as requisições do aplicativo de página única, executa a lógica de negócios necessária e coordena as operações com os outros componentes, como o banco de dados e a comunicação com os demais serviços;
+- **base de dados**: utilizando o postgresql, este componente armazena os dados do sistema, incluindo dados dos usuários e seus lançamentos. Ele responde às requisições da aplicação para ler e gravar dados conforme necessário;
+- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
+- **integração com stripe (sistema)**: o serviço de integração é responsável por obter informações sobre o pagamento e gerenciamento de assinaturas.
+- **integração com gemini (sistema)**: o serviço de integração é responsável por obter insights personalizados.
 
 ### Componentes (Components) - Nível 3:
 
