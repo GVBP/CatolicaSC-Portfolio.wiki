@@ -1,6 +1,6 @@
 <details>
 
-<summary><h2>Referências</h2></summary>
+<summary>Referências</summary>
 
 [1] APP ROUTER. Documentação. Disponível em: https://nextjs.org/docs/app. Acesso em: 29 nov. 2024.
 
