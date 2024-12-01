@@ -58,7 +58,7 @@ Nesta seção, é explorado as considerações de design que guiarão o desenvol
 
 _Figura 4: Visão Arquitetura Simples_
 
-<div>
+</div>
 
 **Figura 4** ilustra uma visão simplificada da arquitetura inicial do sistema. Primeiramente, o cliente, por meio de um navegador, faz uma requisição para a aplicação com a expectativa de acessar as funcionalidades do sistema SmartFin. A aplicação, sendo monolítica, processa a requisição e busca atender às expectativas do usuário dentro do escopo de suas funcionalidades. A aplicação possuí componentes que trabalham em conjunto para processar as requisições do usuário. Esses componentes, representados na Figura 4, são divididos em três camadas:
 
