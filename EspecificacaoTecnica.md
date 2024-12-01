@@ -148,7 +148,36 @@ _Figura 8: Modelo C4 (Components) - Parte 2 - Dashboard_
 
 - **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
 - **dashboard (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para visualizar relatórios gráficos. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados;
-- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas e despesas dos usuários e outros dados financeiros necessários para a geração de relatórios gráficos. Os serviços de transações leem e escrevem dados na base de dados.
+- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas, despesas e investimentos dos usuários e outros dados financeiros necessários para a geração de relatórios gráficos. Os serviços de transações leem e escrevem dados na base de dados.
+
+<div align="center">
+
+![Figura 9: Modelo C4 (Components) - Parte 3 - Transações](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ComponenteTransacoes.png)
+
+_Figura 9: Modelo C4 (Components) - Parte 3 - Transações_
+
+</div>
+
+**Figura 9** ilustra a funcionalidade da Transação, detalhando a visualização do lançamento de receitas, despesas ou investimentos. Os componentes são:
+
+- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
+- **transações (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para registrar os tipos de despesa, receita ou investimento. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados;
+- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas, despesas e investimentos dos usuários. Os serviços de transações leem e escrevem dados na base de dados.
+
+<div align="center">
+
+![Figura 10: Modelo C4 (Components) - Parte 4 - Assinaturas](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ComponenteAssinatura.png)
+
+_Figura 10: Modelo C4 (Components) - Parte 4 - Assinaturas_
+
+</div>
+
+**Figura 10** ilustra a funcionalidade da Assinatura, detalhando a interação entre os componentes envolvidos na assinatura dos usuários, sendo:
+
+- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
+- **assinatura (controller)**: implementado em javascript, este controlador recebe a credencial do usuário autenticado, valida-as informações necessárias e redireciona para a tela de chekout do stripe.
+- **integração com stripe (sistema)**: o serviço de integração é responsável por gerenciar o pagamento das assinaturas, retornando em tempo real as atualizações sobre o status de pagamento das assinaturas do cliente para a aplicação smartfin, por meio de um webhook.
+- **integração com clerk (sistema)**: o serviço de integração é responsável por manter as informações das assinaturas dos clientes atualizadas em tempo real.
 
 </details>
 
