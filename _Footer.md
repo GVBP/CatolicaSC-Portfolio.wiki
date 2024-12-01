@@ -34,7 +34,7 @@
 
 [14] LINT-STAGED. Documentação. Disponível em: https://www.npmjs.com/package/lint-staged/v/12.3.2. Acesso em: 29 nov. 2024.
 
-[15] MIDDLEWARE. Documentação. Disponível em: ttps://nextjs.org/docs/app/building-your-application/routing/middleware. Acesso em: 29 nov. 2024.
+[15] MIDDLEWARE. Documentação. Disponível em: https://nextjs.org/docs/app/building-your-application/routing/middleware. Acesso em: 29 nov. 2024.
 
 [16] NEONDB. Documentação. Disponível em: https://neon.tech/. Acesso em: 29 nov. 2024.
 
