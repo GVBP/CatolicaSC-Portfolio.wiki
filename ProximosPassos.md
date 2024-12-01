@@ -1,6 +1,6 @@
 ## 3. Próximos Passos
 
-O projeto continua em desenvolvimento, acesso o [backlog do projeto](https://github.com/users/GVBP/projects/2) para saber os próximos passos.
+O projeto continua em desenvolvimento, acesse o [backlog do projeto](https://github.com/users/GVBP/projects/2) para saber os próximos passos.
 
 Plano de Entregas:
 
