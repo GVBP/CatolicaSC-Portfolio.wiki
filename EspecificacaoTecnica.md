@@ -147,8 +147,9 @@ _Figura 8: Modelo C4 (Components) - Parte 2 - Dashboard_
 **Figura 8** ilustra a funcionalidade da Dashboard, detalhando a visualização gráfica de relatórios. Os componentes são:
 
 - **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
-- **dashboard (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para visualizar relatórios gráficos. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados;
+- **dashboard (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para visualizar relatórios gráficos, além de solicitar uma análise das transações realizadas no mês informado. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados ou solicita a geração de uma análise do mês selecionado para o modelo de ia;
 - **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas, despesas e investimentos dos usuários e outros dados financeiros necessários para a geração de relatórios gráficos. Os serviços de transações leem e escrevem dados na base de dados.
+- **integração com gemini (sistema)**: o serviço de integração é responsável por retornar insights personalizados com base na análise dos registros mensal lançados pelo cliente.
 
 <div align="center">
 
