@@ -98,8 +98,6 @@ _Figura 5: Modelo C4 (Context)_
 
 ### Contêineres (Containers) - Nível 2:
 
-<!-- Continuar: Implementar o Contêineres (Containers) - Nível 2 -->
-
 <div align="center">
 
 ![Figura 6: Modelo C4 (Containers)](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ConteinerWeb.png)
@@ -121,6 +119,36 @@ _Figura 6: Modelo C4 (Containers)_
 ### Componentes (Components) - Nível 3:
 
 <!-- Continuar: Implementar o Componentes (Components) - Nível 3 -->
+
+O diagrama de componentes ilustra como um contêiner é formado por diferentes componentes, indicando suas responsabilidades individuais e detalhes específicos de tecnologia ou implementação. As figuras 7, 8, 9 e 10 a seguir são representações detalhadas, divididas em partes, do contêiner Aplicação.
+
+<div align="center">
+
+![Figura 7: Modelo C4 (Components) - Parte 1 - Login](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ComponenteLogin.png)
+
+_Figura 7: Modelo C4 (Components) - Parte 1 - Login_
+
+</div>
+
+**Figura 7** ilustra a funcionalidade de Login, detalhando a interação entre os componentes envolvidos na autenticação dos usuários, sendo:
+
+- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
+- **sign in (controller)**: implementado em javascript, este controlador recebe as credenciais de login do aplicativo de página única, valida-as e permite que o usuário acesse o sistema se as credenciais forem corretas.
+- **integração com clerk (sistema)**: o serviço de integração é responsável por obter informações sobre autenticação e gerenciamento de conta.
+
+<div align="center">
+
+![Figura 8: Modelo C4 (Components) - Parte 2 - Dashboard](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/C4ComponenteDashboard.png)
+
+_Figura 8: Modelo C4 (Components) - Parte 2 - Dashboard_
+
+</div>
+
+**Figura 8** ilustra a funcionalidade da Dashboard, detalhando a visualização gráfica de relatórios. Os componentes são:
+
+- **aplicativo de página única**: este é o frontend do sistema, que oferece a interface gráfica para o cliente. Através do navegador web, o cliente faz requisições que são enviadas para a aplicação. Este componente também recebe dados do banco de dados para apresentar ao usuário;
+- **dashboard (controller)**: implementado em javascript, este controlador gerencia as solicitações dos usuários para visualizar relatórios gráficos. Ele recebe as requisições do aplicativo de página única, valida-as e encaminha-as para a base de dados;
+- **base de dados**: utilizando postgresql, esta base de dados armazena informações de receitas e despesas dos usuários e outros dados financeiros necessários para a geração de relatórios gráficos. Os serviços de transações leem e escrevem dados na base de dados.
 
 </details>
 
