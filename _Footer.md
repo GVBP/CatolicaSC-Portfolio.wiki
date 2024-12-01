@@ -1,4 +1,6 @@
-## Referências
+<details>
+
+<summary><h2>Referências</h2></summary>
 
 [1] APP ROUTER. Documentação. Disponível em: https://nextjs.org/docs/app. Acesso em: 29 nov. 2024.
 
@@ -57,6 +59,8 @@
 [28] VS CODE. Documentação. Disponível em: https://code.visualstudio.com/docs. Acesso em: 29 nov. 2024.
 
 [29] ZOD. Documentação. Disponível em: https://zod.dev/. Acesso em: 29 nov. 2024.
+
+</details>
 
 ## Avaliações de Professores
 
