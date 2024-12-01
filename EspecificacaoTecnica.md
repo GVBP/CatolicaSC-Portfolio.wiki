@@ -4,7 +4,8 @@ Essa aplicação abordará uma arquitetura geral monolítica, utilizando como te
 
 ---
 
-# 2.1. Requisitos de Software
+<details open>
+<summary><h1>2.1. Requisitos de Software</h1></summary>
 
 A seção de Requisitos de Software mostra os elementos funcionais e não-funcionais que compõem o software. Estes requisitos são essenciais para garantir que a aplicação atenda às necessidades dos usuários. O diagrama de caso de uso é abordado na seção [2.1.2. Representação dos Requisitos](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#212-representação-dos-requisitos).
 
@@ -40,16 +41,24 @@ O diagrama de caso de uso está dividido em 2UC's.
 
 <!-- Continuar: Implementar os 2UC's -->
 
+</details>
+
 ---
 
-# 2.2. Considerações de Design
+<details open>
+<summary><h1>2.2. Considerações de Design</h1></summary>
 
 Nesta seção, é explorado as considerações de design que guiarão o desenvolvimento do aplicativo SmartFin, além disso, terá aspectos relacionados à usabilidade, experiência do usuário, arquitetura de software e design visual. O banco será disponibilizado via cloud por meio da plataforma NeonDB<sup>[16]</sup>.
 
 ## 2.2.1. Visão Inicial da Arquitetura
 
+<div align="center">
+
 ![Figura 4: Visão Arquitetura Simples](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/visao_arquitetura_simples.png)
+
 _Figura 4: Visão Arquitetura Simples_
+
+<div>
 
 **Figura 4** ilustra uma visão simplificada da arquitetura inicial do sistema. Primeiramente, o cliente, por meio de um navegador, faz uma requisição para a aplicação com a expectativa de acessar as funcionalidades do sistema SmartFin. A aplicação, sendo monolítica, processa a requisição e busca atender às expectativas do usuário dentro do escopo de suas funcionalidades. A aplicação possuí componentes que trabalham em conjunto para processar as requisições do usuário. Esses componentes, representados na Figura 4, são divididos em três camadas:
 
@@ -95,9 +104,12 @@ _Figura 5: Modelo C4 (Context)_
 
 <!-- Continuar: Implementar o Componentes (Components) - Nível 3 -->
 
+</details>
+
 ---
 
-# 2.3. Stack Tecnológica
+<details open>
+<summary><h1>2.3. Stack Tecnológica</h1></summary>
 
 ## 2.3.1. Linguagens de Programação
 
@@ -164,6 +176,8 @@ _Figura 5: Modelo C4 (Context)_
 **Visual Studio Code<sup>[30]</sup>**: Oferece recursos como autocompletar inteligente, depuração integrada, terminal embutido e uma vasta coleção de extensões.
 
 **Wiki do Github**: Útil para registrar informações importantes, guias de uso, decisões de design e outras documentações que ajudam a equipe a manter-se alinhada.
+
+</details>
 
 ---
 
