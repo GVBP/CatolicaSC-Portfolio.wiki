@@ -2,7 +2,7 @@
 
 Siga este passo a passo para acessar a aplicação:
 
-1. **Abra o navegador**
+### 1. Abra o navegador:
 
 - No navegador de sua escolha (e.g., Google Chrome, Firefox, Edge), insira o endereço:
 
@@ -12,10 +12,12 @@ https://smartfin-liard.vercel.app/login
 
 - Pressione **Enter** para acessar a página inicial da aplicação.
 
-2. **Faça login na aplicação**
+### 2. Faça login na aplicação:
 
 - Na tela de login, insira suas credenciais (e-mail e senha) cadastradas ou utilize um método de autenticação social, como Google.
 - Avançar até concluir as etapas necessárias para validar a autenticação.
+
+### Outra Alternativa para Login:
 
 > [!TIP]
 > Para tornar o teste mais prático, foi disponibilizado o acesso de dois usuários de testes:
@@ -26,7 +28,7 @@ https://smartfin-liard.vercel.app/login
 >
 > pw: ZeH!ke5lsqX2
 
-3. **Explore a dashboard**
+### 3. Explore a dashboard:
 
 - Após o login, você será redirecionado para a dashboard principal.
 - Utilize os menus e recursos disponíveis para navegar pelas funcionalidades, como transações e assinatura.
@@ -35,7 +37,7 @@ https://smartfin-liard.vercel.app/login
 >
 > Para gerar o relatório pelo modelo IA e realizar mais de 10 lançamentos por mês, é necessário a assinatura premium.
 
-4. **Realize ações conforme necessário**
+### 4. Realize ações conforme necessário:
 
 - **Registrar transações**: Adicione receitas, despesas ou investimentos.
 
@@ -47,16 +49,18 @@ https://smartfin-liard.vercel.app/login
 >
 > **Gerenciar assinatura**: Acesse o status de sua assinatura, realize pagamentos ou cancele conforme necessário.
 
-5. **Saia da aplicação (opcional)**
+### 5. Saia da aplicação (opcional):
 
 - Para encerrar sua sessão, clique no perfil de usuário no menu superior direito da aplicação e **Sign out**.
 
 ## Como utilizar o Clerk na aplicação?
 
-**Faça login na aplicação**
+### 1. Faça login na aplicação:
 
 - Na tela de login, insira suas credenciais (e-mail e senha) cadastradas ou utilize um método de autenticação social, como Google.
 - Avançar até concluir as etapas necessárias para validar a autenticação.
+
+### Outra Alternativa para Login:
 
 > [!TIP]
 > Para tornar o teste mais prático, foi disponibilizado o acesso de dois usuários de testes:
@@ -69,7 +73,7 @@ https://smartfin-liard.vercel.app/login
 
 ## Como utilizar o Stripe na aplicação?
 
-1. Adquirir Plano
+### 1. Adquirir Plano:
 
 <div align="center">
 
@@ -79,7 +83,7 @@ _Figura 1: Stripe - Adquirir plano_
 
 </div>
 
-2. Tela de Checkout
+### 2. Tela de Checkout:
 
 Preencher com os mesmos dados em tela conforme a **Figura 2**:
 
@@ -98,9 +102,9 @@ _Figura 2: Stripe - Tela de Checkout_
 > Para acessar esse recurso, é necessário a assinatura premium.
 
 > [!WARNING]
-> Limitação de Requisições ao Gemini: O sistema possui uma limitação no uso da ferramenta Gemini. Solicitamos que, durante os testes, você realize apenas o número mínimo de requisições necessárias para validação. O uso excessivo pode comprometer a experiência de outros avaliadores. Agradecemos a compreensão e colaboração! 🙏
+> **Limitação de Requisições ao Gemini**: O sistema possui uma limitação no uso da ferramenta Gemini. Solicitamos que, durante os testes, você realize apenas o número mínimo de requisições necessárias para validação. O uso excessivo pode comprometer a experiência de outros avaliadores. Agradecemos a compreensão e colaboração! 🙏
 
-1. Relatório IA
+### 1. Relatório IA:
 
 Na página da Dashboard, clicar no função **Relatório IA**. Após isso, será aberta uma modal, conforme a **Figura 3**:
 
@@ -112,7 +116,7 @@ _Figura 3: Gemini - Gerar relatório_
 
 </div>
 
-2. Resultado
+### 2. Resultado:
 
 Após acionar a função de **Gerar relatório**, o sistema deve apresentar uma resposta semelhante a **Figura 4**:
 
