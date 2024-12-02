@@ -20,13 +20,7 @@ https://smartfin-liard.vercel.app/login
 > [!TIP]
 > Para tornar o teste mais prático, foi disponibilizado o acesso de dois usuários de testes:
 >
-> Usuário com acesso básico:
->
 > - user_basic+clerk_test@example.com
-> - ZeH!ke5lsqX2
->
-> Usuário com acesso premium:
->
 > - user_premium+clerk_test@example.com
 > - ZeH!ke5lsqX2
 
@@ -102,7 +96,7 @@ _Figura 2: Stripe - Tela de Checkout_
 >
 > Para acessar esse recurso, é necessário a assinatura premium.
 
-> [!WARNING] 
+> [!WARNING]
 > Limitação de Requisições ao Gemini: O sistema possui uma limitação no uso da ferramenta Gemini. Solicitamos que, durante os testes, você realize apenas o número mínimo de requisições necessárias para validação. O uso excessivo pode comprometer a experiência de outros avaliadores. Agradecemos a compreensão e colaboração! 🙏
 
 1. Relatório IA
