@@ -59,14 +59,13 @@ https://smartfin-liard.vercel.app/login
 - Avançar até concluir as etapas necessárias para validar a autenticação.
 
 > [!TIP]
-> Para tornar o teste mais prático, é disponibilizado o acesso de dois usuários de testes:
+> Para tornar o teste mais prático, foi disponibilizado o acesso de dois usuários de testes:
 >
-> - Usuário com acesso premium:
->   - user_premium+clerk_test@example.com
->   - ZeH!ke5lsqX2
-> - Usuário com acesso básico:
->   - user_basic+clerk_test@example.com
->   - ZeH!ke5lsqX2
+> lg: user_basic+clerk_test@example.com
+>
+> lg: user_premium+clerk_test@example.com
+>
+> pw: ZeH!ke5lsqX2
 
 ## Como utilizar o Stripe na aplicação?
 
