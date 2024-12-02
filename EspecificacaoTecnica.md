@@ -226,6 +226,22 @@ A **Figura 10** descreve a funcionalidade de Assinatura, detalhando a interaçã
 - **integração com stripe (sistema externo)**: este serviço gerencia o processamento dos pagamentos das assinaturas. Ele fornece uma tela de checkout segura e comunica, em tempo real, atualizações sobre o status do pagamento por meio de webhooks enviados ao sistema SmartFin.
 - **integração com clerk (sistema externo)**: este serviço mantém as informações das assinaturas dos clientes sincronizadas e atualizadas em tempo real, garantindo que o status de acesso ao sistema esteja sempre alinhado com a situação de pagamento.
 
+## 2.2.4. Modelagem Banco de Dados
+
+<div align="center">
+
+![Figura 11: Modelagem Banco de Dados](https://github.com/GVBP/CatolicaSC-Portfolio/blob/main/docs/smartfin-db-transactions.png)
+
+_Figura 11: Modelagem Banco de Dados_
+
+</div>
+
+Na **Figura 11**, o modelo de dados apresenta a estrutura para o gerenciamento de transações financeiras. A tabela principal Transactions (em verde) armazena informações detalhadas como tipo, categoria, valor, data e método de pagamento, além de referências a outras tabelas.
+
+Os tipos de transações estão em Transaction Types (em azul), enquanto as categorias estão em Transaction Categories (em amarelo), e os métodos de pagamento em Transaction Payment Methods (em roxo).
+
+As relações entre as tabelas conectam cada transação aos seus respectivos tipo, categoria e método de pagamento, criando uma base flexível e organizada para o controle financeiro.
+
 </details>
 
 ---
