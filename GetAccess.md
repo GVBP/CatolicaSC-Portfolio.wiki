@@ -102,6 +102,9 @@ _Figura 2: Stripe - Tela de Checkout_
 >
 > Para acessar esse recurso, é necessário a assinatura premium.
 
+> [!WARNING] 
+> Limitação de Requisições ao Gemini: O sistema possui uma limitação no uso da ferramenta Gemini. Solicitamos que, durante os testes, você realize apenas o número mínimo de requisições necessárias para validação. O uso excessivo pode comprometer a experiência de outros avaliadores. Agradecemos a compreensão e colaboração! 🙏
+
 1. Relatório IA
 
 Na página da Dashboard, clicar no função **Relatório IA**. Após isso, será aberta uma modal, conforme a **Figura 3**:
