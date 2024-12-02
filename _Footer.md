@@ -4,6 +4,8 @@
 >
 > [O que a solução faz?](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/DescricaoProjeto)
 >
+> [Onde está os requisitos de software?](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#21-requisitos-de-software)
+>
 > [Qual a arquitetura da solução?](https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica#221-vis%C3%A3o-inicial-da-arquitetura)
 >
 > [Onde está o código fonte?](https://github.com/GVBP/SmartFin)
