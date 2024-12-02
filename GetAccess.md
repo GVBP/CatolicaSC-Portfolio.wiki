@@ -2,7 +2,7 @@
 
 Siga este passo a passo para acessar a aplicação:
 
-2. **Abra o navegador**
+1. **Abra o navegador**
 
 - No navegador de sua escolha (e.g., Google Chrome, Firefox, Edge), insira o endereço:
 
@@ -12,7 +12,7 @@ https://smartfin-liard.vercel.app/login
 
 - Pressione **Enter** para acessar a página inicial da aplicação.
 
-3. **Faça login na aplicação**
+2. **Faça login na aplicação**
 
 - Na tela de login, insira suas credenciais (e-mail e senha) cadastradas ou utilize um método de autenticação social, como Google.
 - Avançar até concluir as etapas necessárias para validar a autenticação.
@@ -26,7 +26,7 @@ https://smartfin-liard.vercel.app/login
 >
 > pw: ZeH!ke5lsqX2
 
-4. **Explore a dashboard**
+3. **Explore a dashboard**
 
 - Após o login, você será redirecionado para a dashboard principal.
 - Utilize os menus e recursos disponíveis para navegar pelas funcionalidades, como transações e assinatura.
@@ -35,7 +35,7 @@ https://smartfin-liard.vercel.app/login
 >
 > Para gerar o relatório pelo modelo IA e realizar mais de 10 lançamentos por mês, é necessário a assinatura premium.
 
-5. **Realize ações conforme necessário**
+4. **Realize ações conforme necessário**
 
 - **Registrar transações**: Adicione receitas, despesas ou investimentos.
 
@@ -47,7 +47,7 @@ https://smartfin-liard.vercel.app/login
 >
 > **Gerenciar assinatura**: Acesse o status de sua assinatura, realize pagamentos ou cancele conforme necessário.
 
-6. **Saia da aplicação (opcional)**
+5. **Saia da aplicação (opcional)**
 
 - Para encerrar sua sessão, clique no perfil de usuário no menu superior direito da aplicação e **Sign out**.
 
