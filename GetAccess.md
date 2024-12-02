@@ -21,7 +21,9 @@ https://smartfin-liard.vercel.app/login
 > Para tornar o teste mais prático, foi disponibilizado o acesso de dois usuários de testes:
 >
 > lg: user_basic+clerk_test@example.com
+>
 > lg: user_premium+clerk_test@example.com
+>
 > pw: ZeH!ke5lsqX2
 
 4. **Explore a dashboard**
