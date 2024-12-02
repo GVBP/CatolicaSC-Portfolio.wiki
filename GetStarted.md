@@ -6,14 +6,14 @@ Siga estas etapas para configurar e executar o projeto localmente.
 
 ## Pré-requisitos
 
-1. Certifique-se de que você tenha instalado em sua máquina:
+### 1. Certifique-se de que você tenha instalado em sua máquina:
 
 - [Node.js](https://nodejs.org/) (versão 20 ou superior)
 - [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/) (gerenciador de pacotes)
 - [vs code](https://code.visualstudio.com/download) (editor de código)
 - [PostgreSQL](https://www.postgresql.org/) (para o banco de dados)
 
-2. Plugin Prettier:
+### 2. Plugin Prettier:
 
 ```bash
 $ npm install -D prettier prettier-plugin-tailwindcss
@@ -25,21 +25,21 @@ $ npm install -D prettier prettier-plugin-tailwindcss
 }
 ```
 
-3. Clerk:
+### 3. Clerk:
 
 Criar uma conta no site: https://clerk.com/
 
-3.1. Configurar sua variável de ambiente (.env.local):
+#### 3.1. Configurar sua variável de ambiente (.env.local):
 
 > NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
 >
 > CLERK_SECRET_KEY
 
-4. Stripe:
+### 4. Stripe:
 
 Criar uma conta no site: https://stripe.com/br
 
-4.1. Configurar sua variável de ambiente (.env.local):
+#### 4.1. Configurar sua variável de ambiente (.env.local):
 
 > crie e copie o id do produto do catálogo de produtos Stripe
 >
@@ -51,15 +51,15 @@ Criar uma conta no site: https://stripe.com/br
 >
 > STRIPE_SECRET_KEY
 
-4.2. Web Hooks (Stripe - Eventos de destinos):
+#### 4.2. Web Hooks (Stripe - Eventos de destinos):
 
-4.2.1. [Baixe o Stripe CLI](https://stripe.com/docs/stripe-cli#install) e faça login com sua conta Stripe:
+#### 4.2.1. [Baixe o Stripe CLI](https://stripe.com/docs/stripe-cli#install) e faça login com sua conta Stripe:
 
 ```bash
 $ stripe login
 ```
 
-4.2.2. Rotear eventos para seu destino:
+#### 4.2.2. Rotear eventos para seu destino:
 
 ```bash
 $ stripe listen --forward-to localhost:3000/api/webhooks/stripe
@@ -69,13 +69,13 @@ $ stripe listen --forward-to localhost:3000/api/webhooks/stripe
 >
 > NEXT_PUBLIC_STRIPE_CUSTOMER_PORTAL_URL
 
-5. Gemini
+### 5. Gemini
 
 Criar chaves de API:
 
 > GEMINI_API_KEY
 
-6. Vercel
+### 6. Vercel
 
 crie uma conta no site: https://vercel.com/
 
@@ -83,20 +83,20 @@ crie uma conta no site: https://vercel.com/
 >
 > STRIPE_WEBHOOK_SECRET (Web Hooks - Stripe - Eventos de destino)
 
-7. SonarCloud
+### 7. SonarCloud
 
 crie uma conta no site: https://sonarcloud.io/login
 
 ## Configuração do Ambiente
 
-1. **Clone o repositório**
+### 1. **Clone o repositório**
 
 ```bash
 git clone https://github.com/GVBP/SmartFin.git
 cd SmartFin
 ```
 
-2. **Instale as dependências**
+### 2. **Instale as dependências**
 
 ```bash
 npm install
@@ -108,7 +108,7 @@ ou, se estiver usando yarn:
 yarn install
 ```
 
-3. **Configure as variáveis de ambiente**
+### 3. **Configure as variáveis de ambiente**
 
 Crie um arquivo .env.local na raiz do projeto. Atualize as variáveis com as informações do seu ambiente (e.g., configurações do banco de dados, chaves de API).
 
@@ -146,7 +146,7 @@ SONAR_HOST_URL="sua-url-sonar"
 
 ## Executando o Projeto
 
-1. Execute as migrações do banco de dados (opcional, se aplicável):
+### 1. Execute as migrações do banco de dados (opcional, se aplicável):
 
 ```bash
 $ npx prisma migrate dev --name init_db
@@ -158,7 +158,7 @@ ou, caso utilize outro sistema:
 npm run migrate
 ```
 
-2. Inicie o servidor de desenvolvimento
+### 2. Inicie o servidor de desenvolvimento
 
 ```bash
 npm run dev
@@ -170,7 +170,7 @@ ou:
 yarn dev
 ```
 
-3. Acesse a aplicação
+### 3. Acesse a aplicação
 
 Abra o navegador e acesse:
 
@@ -182,7 +182,7 @@ http://localhost:3000
 
 Para rodar os testes automatizados (se disponíveis):
 
-1. Jest:
+### 1. Jest:
 
 ```bash
 npm run test
@@ -192,7 +192,7 @@ npm run test
 yarn test
 ```
 
-2. Cypress:
+### 2. Cypress:
 
 ```bash
 npm run cypress:run
