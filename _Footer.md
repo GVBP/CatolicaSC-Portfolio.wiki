@@ -2,7 +2,7 @@
 <!-- https://github.com/GVBP/CatolicaSC-Portfolio/wiki/EspecificacaoTecnica -->
 <!-- https://github.com/GVBP/CatolicaSC-Portfolio/wiki/ProximosPassos -->
 
-<details open>
+<details>
 
 <summary><h2>Referências</h2></summary>
 
