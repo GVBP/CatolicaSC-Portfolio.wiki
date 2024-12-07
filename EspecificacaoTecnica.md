@@ -13,7 +13,7 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 ### Requisitos Funcionais (RF):
 
-> **Autenticação e Gerenciamento com Clerk (RF1)**: O sistema deve permitir que o cliente realize login e logout de forma segura, utilizando o serviço de integração Clerk. Deve garantir a validação de credenciais, gerenciamento de sessão e proteção do acesso às funcionalidades do sistema.
+> **Autenticação e Gerenciamento (RF1)**: O sistema deve permitir que o cliente realize login e logout de forma segura, garantindo a validação de credenciais, gerenciamento de sessão e proteção do acesso às funcionalidades do sistema.
 >
 > **Dashboard Financeira (RF2)**: O sistema deve apresentar uma dashboard com relatórios gráficos interativos, detalhando receitas, despesas e investimentos dos usuários. Os relatórios devem ser gerados para períodos definidos, como mensal, facilitando a análise financeira.
 >
@@ -27,7 +27,7 @@ A seção de Requisitos de Software mostra os elementos funcionais e não-funcio
 
 ### Requisitos Não-Funcionais (RNF):
 
-> **Segurança (RNF1)**: O sistema deve assegurar acesso seguro aos usuários, implementando autenticação robusta e protegendo dados sensíveis durante o processo de login e em todas as interações com a aplicação.
+> **Segurança (RNF1)**: O sistema deve assegurar acesso seguro aos usuários utilizando o Clerk como serviço externo principal, implementando autenticação robusta e protegendo dados sensíveis durante o processo de login e em todas as interações com a aplicação.
 >
 > **Usabilidade (RNF2)**: O sistema deve proporcionar uma interface de usuário intuitiva e amigável, garantindo uma navegação simples e eficiente, minimizando a curva de aprendizado e facilitando o uso para todos os perfis de usuários.
 >
